@@ -442,31 +442,41 @@ Display Report
 
 ## Dashboard
 
-*(Add screenshot later)*
+**Main dashboard** — Review activity, quality metrics, recent uploads, and workspace status at a glance.
 
----
+![Main Dashboard](docs/screenshots/dashboard.webp)
 
-## Upload Page
+**Dashboard analytics** — A closer view of review totals, analysis metrics, and recent activity.
 
-*(Add screenshot later)*
+![Dashboard Analytics](docs/screenshots/dashboard-analytics.webp)
 
----
+## Code Review Workflow
 
-## Reports Page
+**New code review** — Select a Python file and start the guided multi-stage analysis workflow.
 
-*(Add screenshot later)*
+![New Code Review](docs/screenshots/new-review.webp)
 
----
+## Analysis Results
 
-## Login Page
+**Code quality findings** — Inspect the Pylint score, issue counts, and detailed code quality findings.
 
-*(Add screenshot later)*
+![Code Quality Results](docs/screenshots/code-quality.webp)
 
----
+## Report Library
 
-## Register Page
+**Saved reports** — Search and organize prior reviews, then open summaries and export reports.
 
-*(Add screenshot later)*
+![Report Library](docs/screenshots/report-library.webp)
+
+## Authentication
+
+**Login** — Sign in to access the protected code review workspace.
+
+![Login Page](docs/screenshots/login.webp)
+
+**Registration** — Create an account to begin using the review assistant.
+
+![Registration Page](docs/screenshots/register.webp)
 
 ---
 
